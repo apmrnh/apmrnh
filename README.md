@@ -6,7 +6,7 @@
 
 ## 🧠 Sobre mim
 
-Atualmente cursando Análise e Desenvolvimento de Sistemas no IFPE, com foco na área de Segurança da Informação. Tenho experiência em testes de invasão, OSINT e atuo com ferramentas de segurança ofensiva. Minha trajetória técnica inclui desenvolvimento em Python, C e Java.
+Atualmente cursando Análise e Desenvolvimento de Sistemas no IFPE, com foco na área de Segurança da Informação. Tenho experiência em testes de invasão, OSINT e atuo com ferramentas de segurança ofensiva. Minha trajetória técnica inclui desenvolvimento em Python e C.
 
 Aqui no GitHub, compartilho meus projetos, scripts e resoluções de laboratórios de cibersegurança.
 
@@ -26,8 +26,5 @@ Busco oportunidades para aplicar meus conhecimentos em segurança da informaçã
 
 ## 👾 Linguagens e Tecnologias
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=Burp%20Suite&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=Burp%20Suite&logoColor=white)
 
-## 🛡️ Laboratórios e CTFs
-
-* 🔍 **PortSwigger Academy:** (https://github.com/apmrnh/pentest-portswigger)
